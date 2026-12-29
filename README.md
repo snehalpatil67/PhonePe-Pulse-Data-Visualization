@@ -1,76 +1,74 @@
-# PhonePe-Pulse-Data-Visualization
-Interactive PhonePe Pulse Data Visualization Dashboard using Microsoft Power BI, featuring transaction analysis, user growth, KPIs, and geographical insights.
-# PhonePe Pulse – Data Visualization and Exploration
+# PhonePe Pulse Data Visualization and Exploration
 
 ## Project Overview
-PhonePe Pulse Data Visualization and Exploration is a data visualization project developed using Microsoft Power BI. The project aims to analyze PhonePe transaction and user data and present meaningful insights through an interactive and user-friendly dashboard.
+This project focuses on analyzing and visualizing PhonePe Pulse transaction and user data using Microsoft Power BI. It provides interactive dashboards to understand digital payment trends across different states, years, quarters, and transaction types in India.
 
-The dashboard helps users understand transaction trends, user growth, state-wise performance, district-wise distribution, and other important business metrics.
+## Objectives
+- Analyze PhonePe transaction data.
+- Understand state-wise and year-wise transaction trends.
+- Explore registered user distribution.
+- Identify popular transaction types and user patterns.
+- Present insights through interactive dashboards.
 
-## Project Title
-PhonePe Pulse Data Visualization and Exploration
-
-## Domain
-Fintech
-
-## Technology Used
+## Technologies Used
 - Microsoft Power BI
 - Power Query
 - DAX (Data Analysis Expressions)
-- CSV / Excel Dataset
-- PhonePe Pulse GitHub Dataset
+- CSV Dataset
+- GitHub
 
-## Objectives
-- To analyze PhonePe Pulse transaction and user data.
-- To create an interactive geo-visualization dashboard.
-- To identify transaction trends and user growth.
-- To compare state-wise and district-wise performance.
-- To present useful business insights through KPIs and visualizations.
+## Dashboard Pages
 
-## Project Features
-- Interactive Power BI Dashboard.
-- India Map-based Geo-Visualization.
-- Multiple dropdown slicers for filtering data.
-- KPI Cards for important business metrics.
-- State-wise and District-wise Transaction Analysis.
-- Year-wise and Quarter-wise Analysis.
-- Transaction Type Analysis.
-- User Growth Analysis.
-- Top Transaction and User Analysis.
-- Interactive charts and visual reports.
+### 1. Overview
+- Total Transaction Amount
+- Total Transaction Count
+- Previous Year Amount
+- Year-over-Year Growth
+- State-wise and Year-wise Tables
+- Transaction Amount and Count Charts
+- <img width="1152" height="652" alt="image" src="https://github.com/user-attachments/assets/26df65d4-929c-42cf-9579-98e7ba35c232" />
+
+
+### 2. Map Analysis
+- India map visualization
+- State-wise transaction amount distribution
+- Interactive Year, Quarter, State, and Transaction Type slicers
+- <img width="1201" height="682" alt="image" src="https://github.com/user-attachments/assets/ef648eef-1cf8-4745-ba49-245b714fb753" />
+
+
+### 3. User Analysis
+- Year-wise Registered Users
+- State-wise Registered Users
+- Quarter-wise Registered Users
+- Brand-wise User Distribution
+- Top 10 Districts by Registered Users
+- Year-wise User Growth
+- <img width="1172" height="681" alt="image" src="https://github.com/user-attachments/assets/b5d64399-5c4d-47ff-8336-41eb42cff4da" />
+
+
+## Key Features
+- Interactive slicers and filters
+- State-wise transaction analysis
+- Year-wise transaction comparison
+- User distribution analysis
+- Geographic visualization
+- Data cleaning and transformation using Power Query
 
 ## Dataset
-The dataset is based on PhonePe Pulse data.
+The project uses PhonePe Pulse data containing transaction details, user information, state-wise and district-wise records.
 
-Dataset Source: [PhonePe Pulse GitHub Repository](https://github.com/PhonePe/pulse)
-
-## Dashboard Visualizations
-The dashboard includes:
-- Transaction Analysis
-- User Analysis
-- State-wise Analysis
-- District-wise Analysis
-- Year-wise Growth Analysis
-- Quarter-wise Analysis
-- Geo-Visualization Map
-- KPI Cards
-
-## Tools and Technologies
-**Power BI:** Used to create interactive dashboards and visualizations.
-
-**Power Query:** Used for data preparation and transformation.
-
-**DAX:** Used to create measures and calculate key performance indicators.
-
-## Learning Outcomes
-- Developed practical skills in Microsoft Power BI.
-- Learned data visualization and analysis techniques.
-- Improved analytical and problem-solving skills.
-- Understood transaction trends and user engagement in the fintech domain.
-- Gained experience in creating interactive dashboards.
+## How to Run the Project
+1. Download or clone this repository.
+2. Open the Power BI `.pbix` file using Microsoft Power BI Desktop.
+3. Update the CSV file paths if required.
+4. Refresh the dataset.
+5. Explore the interactive dashboard.
 
 ## Conclusion
-This project provides an interactive visualization of PhonePe Pulse data using Microsoft Power BI. It helps analyze transaction patterns, user growth, and geographical distribution through charts, KPI cards, filters, and map visualizations. The dashboard makes complex data easier to understand and supports data-driven decision-making.
+This project provides an interactive view of PhonePe digital payment trends in India. It helps understand transaction patterns, regional differences, and user growth through data visualization.
+
+## Author
+Snehal Patil
 
 ## Project Type
-Data Visualization and Business Intelligence Project.
+Data Visualization and Exploration – Fintech Domain.
